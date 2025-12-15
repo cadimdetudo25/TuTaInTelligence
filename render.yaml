@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: tuta-intelligence
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
